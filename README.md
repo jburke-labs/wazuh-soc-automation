@@ -286,7 +286,7 @@ Even at this stage of the build, the work so far demonstrates several things wor
 
 ## Full Documentation
 
-The complete project writeup including full architecture context, use case design, and phase-by-phase implementation notes is available in the [Project Cerberus Notion workspace](https://www.notion.so/2a6fe4fa7fd380ad83a0cedb79e6dfb8).
+The complete project writeup including full architecture context, use case design, and phase-by-phase implementation notes is available in the [Project Cerberus Notion workspace](https://dent-trampoline-c53.notion.site/Project-Cerberus-Public-Portfolio-351fe4fa7fd3816384c5d06cabbc1a9d?source=copy_link).
 
 ---
 
